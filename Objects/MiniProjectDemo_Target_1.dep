@@ -1,0 +1,145 @@
+Dependencies for Project 'MiniProjectDemo', Target 'Target_1': (DO NOT MODIFY !)
+CompilerVersion: 6240000::V6.24::ARMCLANG
+F (.\src\demo_main.c)(0x6A22B320)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./drivers-I./RTE/CMSIS-View-I./RTE/_Target_1-ID:/Local/Arm/Packs/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/Local/Arm/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include-ID:/Local/Arm/Packs/Keil/STM32F4xx_DFP/2.15.0/Drivers/CMSIS/Device/ST/STM32F4xx/Include-D__UVISION_VERSION="543" -DSTM32F401xE -D_RTE_-o ./objects/demo_main.o -MMD)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\stm32f401xe.h)(0x69BD0EBB)
+I (D:\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm4.h)(0x69BCFF36)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\system_stm32f4xx.h)(0x69BD0EBB)
+I (src\..\src\hfiles\timer_delay.h)(0x6A2291E4)
+I (src\..\src\hfiles\i2c1_bus.h)(0x6A2291E4)
+I (src\..\src\hfiles\oled.h)(0x6A2291E4)
+I (src\..\src\hfiles\utils.h)(0x6A2291E4)
+I (src\..\src\hfiles\onewire.h)(0x6A2291E4)
+I (src\..\src\hfiles\temp_only_test.h)(0x6A22B320)
+I (src\..\src\hfiles\buttons.h)(0x6A22B320)
+I (src\..\src\hfiles\ds18s20.h)(0x6A2291E4)
+I (src\..\src\hfiles\mpu6500.h)(0x6A2291E4)
+I (src\..\src\hfiles\ui_display.h)(0x6A2291E4)
+I (src\..\src\hfiles\kalman.h)(0x6A2291E4)
+I (src\..\src\hfiles\lcd.h)(0x6A2291E4)
+F (.\drivers\gpio.c)(0x6A2291E3)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./drivers-I./RTE/CMSIS-View-I./RTE/_Target_1-ID:/Local/Arm/Packs/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/Local/Arm/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include-ID:/Local/Arm/Packs/Keil/STM32F4xx_DFP/2.15.0/Drivers/CMSIS/Device/ST/STM32F4xx/Include-D__UVISION_VERSION="543" -DSTM32F401xE -D_RTE_-o ./objects/gpio.o -MMD)
+I (drivers\platform.h)(0x6A2291E3)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\STM32F4xx.h)(0x69BD0EBB)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\stm32f401xe.h)(0x69BD0EBB)
+I (D:\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm4.h)(0x69BCFF36)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\system_stm32f4xx.h)(0x69BD0EBB)
+I (drivers\gpio.h)(0x6A2291E3)
+F (.\drivers\gpio.h)(0x6A2291E3)()
+F (.\drivers\i2c.c)(0x6A2291E3)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./drivers-I./RTE/CMSIS-View-I./RTE/_Target_1-ID:/Local/Arm/Packs/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/Local/Arm/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include-ID:/Local/Arm/Packs/Keil/STM32F4xx_DFP/2.15.0/Drivers/CMSIS/Device/ST/STM32F4xx/Include-D__UVISION_VERSION="543" -DSTM32F401xE -D_RTE_-o ./objects/i2c.o -MMD)
+I (drivers\platform.h)(0x6A2291E3)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\STM32F4xx.h)(0x69BD0EBB)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\stm32f401xe.h)(0x69BD0EBB)
+I (D:\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm4.h)(0x69BCFF36)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\system_stm32f4xx.h)(0x69BD0EBB)
+I (drivers\stm32f4xx_i2c.h)(0x6A2291E3)
+I (drivers\STM32F4xx_RCC.h)(0x6A2291E4)
+I (drivers\STM32F4xx_GPIO.h)(0x6A2291E3)
+F (.\drivers\i2c.h)(0x6A2291E3)()
+F (.\drivers\platform.h)(0x6A2291E3)()
+F (.\drivers\stm32f4xx_adc.c)(0x6A2291E3)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./drivers-I./RTE/CMSIS-View-I./RTE/_Target_1-ID:/Local/Arm/Packs/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/Local/Arm/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include-ID:/Local/Arm/Packs/Keil/STM32F4xx_DFP/2.15.0/Drivers/CMSIS/Device/ST/STM32F4xx/Include-D__UVISION_VERSION="543" -DSTM32F401xE -D_RTE_-o ./objects/stm32f4xx_adc.o -MMD)
+I (drivers\stm32f4xx_adc.h)(0x6A2291E3)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\stm32f4xx.h)(0x69BD0EBB)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\stm32f401xe.h)(0x69BD0EBB)
+I (D:\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm4.h)(0x69BCFF36)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\system_stm32f4xx.h)(0x69BD0EBB)
+I (drivers\stm32f4xx_rcc.h)(0x6A2291E4)
+F (.\drivers\stm32f4xx_adc.h)(0x6A2291E3)()
+F (.\drivers\stm32f4xx_gpio.c)(0x6A2291E3)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./drivers-I./RTE/CMSIS-View-I./RTE/_Target_1-ID:/Local/Arm/Packs/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/Local/Arm/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include-ID:/Local/Arm/Packs/Keil/STM32F4xx_DFP/2.15.0/Drivers/CMSIS/Device/ST/STM32F4xx/Include-D__UVISION_VERSION="543" -DSTM32F401xE -D_RTE_-o ./objects/stm32f4xx_gpio.o -MMD)
+I (drivers\stm32f4xx_rcc.h)(0x6A2291E4)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\stm32f4xx.h)(0x69BD0EBB)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\stm32f401xe.h)(0x69BD0EBB)
+I (D:\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm4.h)(0x69BCFF36)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\system_stm32f4xx.h)(0x69BD0EBB)
+I (drivers\stm32f4xx_gpio.h)(0x6A2291E3)
+F (.\drivers\stm32f4xx_gpio.h)(0x6A2291E3)()
+F (.\drivers\stm32f4xx_i2c.c)(0x6A2291E3)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./drivers-I./RTE/CMSIS-View-I./RTE/_Target_1-ID:/Local/Arm/Packs/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/Local/Arm/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include-ID:/Local/Arm/Packs/Keil/STM32F4xx_DFP/2.15.0/Drivers/CMSIS/Device/ST/STM32F4xx/Include-D__UVISION_VERSION="543" -DSTM32F401xE -D_RTE_-o ./objects/stm32f4xx_i2c.o -MMD)
+I (drivers\stm32f4xx_i2c.h)(0x6A2291E3)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\stm32f4xx.h)(0x69BD0EBB)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\stm32f401xe.h)(0x69BD0EBB)
+I (D:\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm4.h)(0x69BCFF36)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\system_stm32f4xx.h)(0x69BD0EBB)
+I (drivers\stm32f4xx_rcc.h)(0x6A2291E4)
+F (.\drivers\stm32f4xx_i2c.h)(0x6A2291E3)()
+F (.\drivers\stm32f4xx_rcc.c)(0x6A2291E4)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./drivers-I./RTE/CMSIS-View-I./RTE/_Target_1-ID:/Local/Arm/Packs/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/Local/Arm/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include-ID:/Local/Arm/Packs/Keil/STM32F4xx_DFP/2.15.0/Drivers/CMSIS/Device/ST/STM32F4xx/Include-D__UVISION_VERSION="543" -DSTM32F401xE -D_RTE_-o ./objects/stm32f4xx_rcc.o -MMD)
+I (drivers\stm32f4xx_rcc.h)(0x6A2291E4)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\stm32f4xx.h)(0x69BD0EBB)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\stm32f401xe.h)(0x69BD0EBB)
+I (D:\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm4.h)(0x69BCFF36)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\system_stm32f4xx.h)(0x69BD0EBB)
+F (.\drivers\stm32f4xx_rcc.h)(0x6A2291E4)()
+F (.\drivers\stm32f4xx_usart.c)(0x6A2291E4)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./drivers-I./RTE/CMSIS-View-I./RTE/_Target_1-ID:/Local/Arm/Packs/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/Local/Arm/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include-ID:/Local/Arm/Packs/Keil/STM32F4xx_DFP/2.15.0/Drivers/CMSIS/Device/ST/STM32F4xx/Include-D__UVISION_VERSION="543" -DSTM32F401xE -D_RTE_-o ./objects/stm32f4xx_usart.o -MMD)
+I (drivers\stm32f4xx_rcc.h)(0x6A2291E4)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\stm32f4xx.h)(0x69BD0EBB)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\stm32f401xe.h)(0x69BD0EBB)
+I (D:\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm4.h)(0x69BCFF36)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\system_stm32f4xx.h)(0x69BD0EBB)
+I (drivers\stm32f4xx_usart.h)(0x6A2291E4)
+F (.\drivers\stm32f4xx_usart.h)(0x6A2291E4)()
+F (.\drivers\timer.c)(0x6A2291E4)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./drivers-I./RTE/CMSIS-View-I./RTE/_Target_1-ID:/Local/Arm/Packs/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/Local/Arm/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include-ID:/Local/Arm/Packs/Keil/STM32F4xx_DFP/2.15.0/Drivers/CMSIS/Device/ST/STM32F4xx/Include-D__UVISION_VERSION="543" -DSTM32F401xE -D_RTE_-o ./objects/timer.o -MMD)
+I (drivers\platform.h)(0x6A2291E3)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\STM32F4xx.h)(0x69BD0EBB)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\stm32f401xe.h)(0x69BD0EBB)
+I (D:\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm4.h)(0x69BCFF36)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\system_stm32f4xx.h)(0x69BD0EBB)
+I (drivers\timer.h)(0x6A2291E4)
+F (.\drivers\timer.h)(0x6A2291E4)()
+F (.\drivers\uart.c)(0x6A2291E4)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./drivers-I./RTE/CMSIS-View-I./RTE/_Target_1-ID:/Local/Arm/Packs/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/Local/Arm/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include-ID:/Local/Arm/Packs/Keil/STM32F4xx_DFP/2.15.0/Drivers/CMSIS/Device/ST/STM32F4xx/Include-D__UVISION_VERSION="543" -DSTM32F401xE -D_RTE_-o ./objects/uart.o -MMD)
+I (drivers\platform.h)(0x6A2291E3)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\STM32F4xx.h)(0x69BD0EBB)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\stm32f401xe.h)(0x69BD0EBB)
+I (D:\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm4.h)(0x69BCFF36)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\system_stm32f4xx.h)(0x69BD0EBB)
+I (drivers\uart.h)(0x6A2291E4)
+I (drivers\STM32F4xx_RCC.h)(0x6A2291E4)
+I (drivers\STM32F4xx_USART.h)(0x6A2291E4)
+I (drivers\STM32F4xx_GPIO.h)(0x6A2291E3)
+F (.\drivers\uart.h)(0x6A2291E4)()
+F (.\src\cfiles\buttons.c)(0x00000000)()
+F (.\src\cfiles\delay.c)(0x00000000)()
+F (.\src\cfiles\ds18s20.c)(0x00000000)()
+F (.\src\cfiles\foun5x7.c)(0x00000000)()
+F (.\src\cfiles\i2c1_bus.c)(0x00000000)()
+F (.\src\cfiles\mpu6500.c)(0x00000000)()
+F (.\src\cfiles\OLED.c)(0x00000000)()
+F (.\src\cfiles\onewire.c)(0x00000000)()
+F (.\src\cfiles\timer_delay.c)(0x00000000)()
+F (.\src\cfiles\Kalman.c)(0x00000000)()
+F (.\src\hfiles\buttons.h)(0x6A22B320)()
+F (.\src\hfiles\delay.h)(0x6A2291E4)()
+F (.\src\hfiles\ds18s20.h)(0x6A2291E4)()
+F (.\src\hfiles\font5x7.h)(0x6A2291E4)()
+F (.\src\hfiles\i2c1_bus.h)(0x6A2291E4)()
+F (.\src\hfiles\Kalman.h)(0x6A2291E4)()
+F (.\src\hfiles\lcd.h)(0x6A2291E4)()
+F (.\src\hfiles\mpu6500.h)(0x6A2291E4)()
+F (.\src\hfiles\OLED.h)(0x6A2291E4)()
+F (.\src\hfiles\onewire.h)(0x6A2291E4)()
+F (.\src\hfiles\timer_delay.h)(0x6A2291E4)()
+F (.\src\hfiles\ui_display.h)(0x6A2291E4)()
+F (.\src\hfiles\utils.h)(0x6A2291E4)()
+F (.\src\Libfiles\LCDFunctions.lib)(0x6A2291E4)()
+F (.\src\Libfiles\Demo_mini_Project.lib)(0x6A2291E4)()
+F (.\src\utils.c)(0x6A2291E4)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./drivers-I./RTE/CMSIS-View-I./RTE/_Target_1-ID:/Local/Arm/Packs/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/Local/Arm/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include-ID:/Local/Arm/Packs/Keil/STM32F4xx_DFP/2.15.0/Drivers/CMSIS/Device/ST/STM32F4xx/Include-D__UVISION_VERSION="543" -DSTM32F401xE -D_RTE_-o ./objects/utils.o -MMD)
+I (src\..\src\hfiles\utils.h)(0x6A2291E4)
+F (.\src\ui_display.c)(0x6A22B320)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./drivers-I./RTE/CMSIS-View-I./RTE/_Target_1-ID:/Local/Arm/Packs/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/Local/Arm/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include-ID:/Local/Arm/Packs/Keil/STM32F4xx_DFP/2.15.0/Drivers/CMSIS/Device/ST/STM32F4xx/Include-D__UVISION_VERSION="543" -DSTM32F401xE -D_RTE_-o ./objects/ui_display.o -MMD)
+I (src\..\src\hfiles\ui_display.h)(0x6A2291E4)
+I (src\..\src\hfiles\oled.h)(0x6A2291E4)
+I (src\..\src\hfiles\buttons.h)(0x6A22B320)
+I (src\..\src\hfiles\utils.h)(0x6A2291E4)
+I (src\..\src\hfiles\timer_delay.h)(0x6A2291E4)
+I (src\..\src\hfiles\font5x7.h)(0x6A2291E4)
+I (src\..\src\hfiles\lcd.h)(0x6A2291E4)
+F (D:/Local/Arm/Packs/ARM/CMSIS-View/1.2.0/EventRecorder/Source/EventRecorder.c)(0x69BCFF69)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./drivers-I./RTE/CMSIS-View-I./RTE/_Target_1-ID:/Local/Arm/Packs/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/Local/Arm/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include-ID:/Local/Arm/Packs/Keil/STM32F4xx_DFP/2.15.0/Drivers/CMSIS/Device/ST/STM32F4xx/Include-D__UVISION_VERSION="543" -DSTM32F401xE -D_RTE_-o ./objects/eventrecorder.o -MMD)
+I (RTE\_Target_1\RTE_Components.h)(0x6A2291E4)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\stm32f4xx.h)(0x69BD0EBB)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\stm32f401xe.h)(0x69BD0EBB)
+I (D:\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm4.h)(0x69BCFF36)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\system_stm32f4xx.h)(0x69BD0EBB)
+I (D:\Local\Arm\Packs\ARM\CMSIS-View\1.2.0\EventRecorder\Include\EventRecorder.h)(0x69BCFF69)
+I (RTE\CMSIS-View\EventRecorderConf.h)(0x6A2291E4)
+F (RTE/CMSIS-View/EventRecorderConf.h)(0x6A2291E4)()
+F (RTE/Device/STM32F401RETx/startup_stm32f401xe.s)(0x6A2291E4)(--cpu Cortex-M4.fp.sp --pd "__EVAL SETA 1" -g --diag_suppress=A1950W-I.\RTE\CMSIS-View-I.\RTE\_Target_1-ID:\Local\Arm\Packs\ARM\CMSIS-View\1.2.0\EventRecorder\Include-ID:\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include-ID:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include--pd "__UVISION_VERSION SETA 543"--pd "STM32F401xE SETA 1"--pd "_RTE_ SETA 1"--list .\listings\startup_stm32f401xe.lst--xref -o .\objects\startup_stm32f401xe.o--depend .\objects\startup_stm32f401xe.d)
+F (RTE/Device/STM32F401RETx/system_stm32f4xx.c)(0x6A2291E4)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ./drivers-I./RTE/CMSIS-View-I./RTE/_Target_1-ID:/Local/Arm/Packs/ARM/CMSIS-View/1.2.0/EventRecorder/Include-ID:/Local/Arm/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include-ID:/Local/Arm/Packs/Keil/STM32F4xx_DFP/2.15.0/Drivers/CMSIS/Device/ST/STM32F4xx/Include-D__UVISION_VERSION="543" -DSTM32F401xE -D_RTE_-o ./objects/system_stm32f4xx.o -MMD)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\stm32f4xx.h)(0x69BD0EBB)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\stm32f401xe.h)(0x69BD0EBB)
+I (D:\Local\Arm\Packs\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm4.h)(0x69BCFF36)
+I (D:\Local\Arm\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include\system_stm32f4xx.h)(0x69BD0EBB)
